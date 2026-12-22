@@ -1,0 +1,18 @@
+
+{
+  "dut": "sync_fifo",
+  "verif": "/app/data/verif",
+  "tb": "tb_sync_fifo.sv",
+  "tb_top": "tb_sync_fifo",
+  "sva": "sync_fifo_sva.sv",
+  "sva_module": "sync_fifo_sva",
+  "monitor": [],
+  "seeds": 3,
+  "harness_seeds": 2,
+  "mutant_share": 0.95,
+  "sva_share": 0.5,
+  "budget": {
+    "build_s": 120,
+    "run_s": 10
+  }
+}

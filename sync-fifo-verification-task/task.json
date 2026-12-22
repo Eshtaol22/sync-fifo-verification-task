@@ -1,0 +1,6 @@
+{
+  "task_id": "parameterized-synchronous-fifo-verification",
+  "title": "Verify a Parameterized Synchronous FIFO Using SystemVerilog and SVA",
+  "primary_artifact": "/app/data/verif/tb_sync_fifo.sv",
+  "description": "Create a self-checking SystemVerilog testbench and SVA properties for the supplied synchronous FIFO. Do not modify the DUT."
+}
